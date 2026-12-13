@@ -1,9 +1,1 @@
-# Évora Academy
 
-Publique estes arquivos juntos na mesma pasta da hospedagem. O site usa JavaScript em módulo e deve ser servido por HTTP(S). Use HTTPS com o Supabase real. Para uma conferência local, sirva esta pasta, por exemplo com `python3 -m http.server 8000`, e acesse `http://localhost:8000`. Abrir o HTML pelo sistema de arquivos pode impedir o carregamento do módulo.
-
-O HTML e os estilos estão em `index.html`. A camada visual nova (acesso e planner, computador e celular) fica em `evora-layout.css`, carregada logo depois dos estilos do `index.html`; para voltar ao visual anterior, basta remover a linha que a carrega. O comportamento do planner e a autenticação ficam em `planner.js`. O botão de exibição da senha e as animações ficam em `interface.js`. A configuração pública do Supabase permanece em `supabase-config.js`.
-
-A política de segurança limita a execução de scripts aos arquivos locais e à versão fixada do SDK. Se atualizar o SDK, atualize também o endereço em ambas as referências em `index.html` e o hash SHA-384 de integridade. O HTML usa estilos embutidos e as fontes externas já previstas no design.
-
-Antes de publicar para estudantes, confira o isolamento por usuário nas tabelas de dados e histórico e a atualização da revisão no Supabase. O pacote inclui o frontend e a configuração pública. As políticas, permissões, gatilhos e configurações de e-mail do projeto ficam no Supabase.
